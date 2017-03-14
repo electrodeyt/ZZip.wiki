@@ -1,0 +1,1 @@
+Welcome to the ZZip wiki! This wiki isn't focused on showing people how to use the command line tool yet, as it is so simple to use that you shouldn't require a wiki for learning how to use it. Instead, it's made to show people how both the File Format and the Extractor work.
